@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# Temporary backups
+*.bak
+app-before-encoding-fix.py
+app-v060-backup.py
+fix_encoding.py
+fix_ui.py
+improve_prompt.py
+improve_kubernetes_accuracy.py
+improve_ui.py
